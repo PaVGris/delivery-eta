@@ -1,0 +1,114 @@
+{
+  "splits": [
+    {
+      "start_day": 0,
+      "end_day": 28,
+      "asof_seconds": 2419200,
+      "total": 3360,
+      "mature": 3150,
+      "excluded": 210
+    },
+    {
+      "start_day": 28,
+      "end_day": 38,
+      "asof_seconds": 3283200,
+      "total": 1200,
+      "mature": 994,
+      "excluded": 206
+    },
+    {
+      "start_day": 38,
+      "end_day": 48,
+      "asof_seconds": 4147200,
+      "total": 1200,
+      "mature": 988,
+      "excluded": 212
+    },
+    {
+      "start_day": 48,
+      "end_day": 54,
+      "asof_seconds": 5356800,
+      "total": 720,
+      "mature": 720,
+      "excluded": 0
+    },
+    {
+      "start_day": 62,
+      "end_day": 82,
+      "asof_seconds": 7084800,
+      "total": 2400,
+      "mature": 2187,
+      "excluded": 213
+    }
+  ],
+  "validation": {
+    "median": 10.83325870474718,
+    "linear": 2.3001026056761518,
+    "linear_grid": 2.3156536366662057
+  },
+  "winner": "linear",
+  "test": {
+    "all": {
+      "baseline": {
+        "n": 720,
+        "mae": 10.969636778132024,
+        "under_n": 362,
+        "under_hours_per_order": 5.8064757740654995,
+        "coverage": 0.8930555555555556,
+        "width": 42.37328967209177
+      },
+      "winner": {
+        "n": 720,
+        "mae": 2.415967592468292,
+        "under_n": 373,
+        "under_hours_per_order": 1.1956568161777685,
+        "coverage": 0.8916666666666667,
+        "width": 9.670643685683913
+      }
+    },
+    "far": {
+      "baseline": {
+        "n": 140,
+        "mae": 17.035538897742768,
+        "under_n": 140,
+        "under_hours_per_order": 17.035538897742768,
+        "coverage": 0.6571428571428571,
+        "width": 42.37328967209177
+      },
+      "winner": {
+        "n": 140,
+        "mae": 2.4104556681878875,
+        "under_n": 72,
+        "under_hours_per_order": 1.1992465894536872,
+        "coverage": 0.9214285714285714,
+        "width": 9.670643685683913
+      }
+    },
+    "rain": {
+      "baseline": {
+        "n": 185,
+        "mae": 11.241677239992777,
+        "under_n": 102,
+        "under_hours_per_order": 7.323363349116419,
+        "coverage": 0.8810810810810811,
+        "width": 42.37328967209177
+      },
+      "winner": {
+        "n": 185,
+        "mae": 2.2792643361860954,
+        "under_n": 96,
+        "under_hours_per_order": 1.1527425062162735,
+        "coverage": 0.8972972972972973,
+        "width": 9.670643685683913
+      }
+    }
+  },
+  "paired": {
+    "block_days": 6,
+    "improvement": 8.553669185663733,
+    "ci95": [
+      7.887762090583984,
+      9.164594378999773
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "code_sha256": "5f3cab806711304b9760624dda0d037e8bc0d282045ac2554b47537b1d42fd61",
+  "sources": {
+    "benchmark.py": "f8b463b8a56b3203d7a34c0592d292db6b765e50466877bcaf767247520535dc",
+    "common.py": "64a90ec41bf897378c2f32bf87aad05bd50fb0b354ae223c86650a360cc3a5f2",
+    "config.json": "922794a18755c85b2d6be5627345151d1344b92c5cc953042eb158e16f8a9f97",
+    "data.py": "dc9c59434f97cb78f1ed64eb9f60c0e44bf4cd02bec8bb46a3c30d60bf5fc06f",
+    "experiment.py": "3004bb36ae4f86bccb4e2cda99b6f8198f90b6982481c757afe07c244b0fbbb9",
+    "model.py": "3016b1dc3b571ae9332cb938a3e7c7f51e09aeb542984efbb80629b8242262bf",
+    "replay.py": "5b7925247d92cb31c46b6f67cfd66f04b2ebd6a26f9a6eac836e9b28bff53a14",
+    "requirements.txt": "536dacabed790848d2cc2346fbcab4eaddeb4a4eaf392751cef3dac68a2e423f",
+    "service.py": "daf1c697bdb53982798d0876e0f5a4da5f5988cf5b4782172e4b7829f3cd7e4f",
+    "tests/test_project.py": "5a772c48bb251cb23688b6e0d5d14dfa56187070ae869c70481ac86f94122365"
+  },
+  "python": "3.13.9",
+  "seed": 2026,
+  "data_sha256": "33d5167f279b6ae3a38049b8680b90aa1a706e5f94ff6a6e05d10b161f8ba055",
+  "bundles": {
+    "v1.json": "cdfd4d5d108d5938f1963471d7c4dda83beb1d6318e39f622e922875c110b306",
+    "v2.json": "dcd8f99675c1bedb42d0777c932c09697b0ac2e13175c4341ef6cc7eb7295cde",
+    "v3.json": "807e93d28cff2bbb1ef479cf0b35f3ac22839cecc33c14ebacf0c7d4ee423a80"
+  }
+}

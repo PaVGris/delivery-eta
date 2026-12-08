@@ -1,0 +1,23 @@
+[
+  {
+    "day": 62,
+    "reason": "start",
+    "stage": "shadow",
+    "path": "artifacts/v1.json",
+    "candidate": "artifacts/v2.json"
+  },
+  {
+    "day": 63,
+    "reason": "shadow gate passed",
+    "stage": "canary",
+    "path": "artifacts/v1.json",
+    "candidate": "artifacts/v2.json"
+  },
+  {
+    "day": 66,
+    "reason": "automatic rollback: error_rate",
+    "stage": "stable",
+    "path": "artifacts/v1.json",
+    "candidate": null
+  }
+]

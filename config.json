@@ -1,0 +1,9 @@
+{
+  "seed": 2026, "orders_per_day": 120, "days": 82,
+  "distance_uniform_km": [0, 1000], "load_uniform": [0, 1],
+  "rain_probability": 0.25, "replay_rain_probability": 0.65,
+  "split_days": [0, 28, 38, 48, 62, 82],
+  "far_route_km": 800, "bootstrap_draws": 1000,
+  "rps": 20, "p95_budget_ms": 100, "window": 120,
+  "min_canary": 15, "error_limit": 0.01, "canary_share": 0.25
+}

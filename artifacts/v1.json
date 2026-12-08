@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "data_schema": "order-v1",
+  "transform": "named-v1",
+  "features": [
+    "distance_km",
+    "load",
+    "rain"
+  ],
+  "fallback": 41.73498505162416,
+  "radius": 4.851776758088803,
+  "offsets": {},
+  "weights": [
+    12.184880327160034,
+    0.03956941849324457,
+    18.0892331177997,
+    6.0927728013960465
+  ],
+  "kind": "linear"
+}

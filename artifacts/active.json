@@ -1,0 +1,5 @@
+{
+  "stage": "shadow",
+  "path": "artifacts/v1.json",
+  "candidate": "artifacts/v3.json"
+}
